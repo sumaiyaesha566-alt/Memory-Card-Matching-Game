@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Card Matching Game</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🌸 Memory Card Game 🌸</h1>
+
+        <p>Find the matching pairs!</p>
+        <div class="level-selection">
+    <label for="level">Choose Level:</label>
+
+    <select id="level">
+        <option value="4">Easy</option>
+        <option value="6">Medium</option>
+        <option value="8">Hard</option>
+    </select>
+</div>
+
+        <div class="game-info">
+            <button id="startBtn">Start Game 🌸</button>
+           
+    <span>Moves: 0</span>
+    <span>Time: 00:00</span>
+    <span>Best: --</span>
+
+        </div>
+
+        <div class="game-board" id="gameBoard">
+            
+        </div>
+        <p id="winMessage"></p>
+
+        <button id="restartBtn">Restart Game</button>
+
+    </div>
+
+    <script src="game.js"></script>
+
+</body>
+</html>
