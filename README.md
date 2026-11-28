@@ -6,36 +6,37 @@ A cute and colorful Memory Card Matching Game for laptop and mobile browsers.
 Memory-Card-Matching-Game is a cute and colorful browser based game. The main objectives is to find and match pairs of identical cards.
 Players flip two cards at a time. If the cards are identical, they remain open. If they are different, they turn back over. The game ends when all pairs are matched.
 
-✨ Planned Features
+## 🎮 Live Demo
+[Play the Game](https://sumaiyaesha566-alt.github.io/Memory-Card-Matching-Game/)
 
-•Cute and colorful user interface.
+## 📌 About the Project
+Memory Card Matching Game is a browser-based game where players flip cards and find matching pairs. The goal is to match all pairs with fewer moves and less time.
 
-•Interactive memory cards.
+## ✨ Features
+- Three difficulty levels: Easy, Medium, and Hard
+- Interactive card matching
+- Move counter
+- Game timer
+- Player name input
+- Final score calculation
+- Best score saved using Local Storage
+- Restart option
+- Responsive design for mobile and desktop
 
-•Card matching system.
+## 🛠️ Technologies Used
+- HTML
+- CSS
+- JavaScript
 
-•Timer and moves counter.
+## 🕹️ How to Play
+1. Enter your name.
+2. Select a difficulty level.
+3. Flip two cards at a time.
+4. Find all matching pairs.
+5. Complete the game with fewer moves and less time to get a higher score.
 
-•Score tracking.
+## 👩‍💻 Developer
+**Sumaiya**
 
-•Restart game option.
-
-•Winning message.
-
-•Responsive design for mobile and desktop.
-
-⚙️ Technologies
-
-•HTML 
-
-•CSS 
-
-•JavaScript 
-
-💻 Platform
-
-Web Browser (Laptop and Mobile)
-
-🌟 Project Status
-
-Planning and initial development stage.
+## 📄 License
+This project is created for educational purposes.
