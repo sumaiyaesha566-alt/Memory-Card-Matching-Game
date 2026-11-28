@@ -18,6 +18,9 @@ const gameBoard = document.getElementById("gameBoard");
 const movesDisplay = document.querySelector(".game-info span");
 const timeDisplay = document.querySelectorAll(".game-info span")[1];
 const winMessage = document.getElementById("winMessage");
+const scoreDisplay = document.getElementById("scoreDisplay");
+const playerNameInput = document.getElementById("playerName");
+
 const restartBtn = document.getElementById("restartBtn");
 const startBtn = document.getElementById("startBtn");
 const levelSelect = document.getElementById("level");
@@ -145,17 +148,21 @@ if (matchedPairs === pairCount) {
             moves
         );
 
-        winMessage.textContent =
-            "🎉 Congratulations! New Best Score! 🎉";
+       winMessage.textContent =
+    "🎉 " + playerNameInput.value +
+    ", Congratulations! New Best Score! 🎉";
 
     } else {
 
-        winMessage.textContent =
-            "🎉 Congratulations! You Won! 🎉";
-
+       winMessage.textContent =
+    "🎉 " + playerNameInput.value +
+    ", Congratulations! You Won! 🎉";
     }
 
     updateBestDisplay();
+    const finalScore = Math.max(0, 1000 - moves * 20 - seconds * 2);
+
+scoreDisplay.textContent = "Your Final Score: " + finalScore;
 
 }
 
@@ -203,6 +210,7 @@ function restartGame() {
     timeDisplay.textContent = "Time: 00:00";
     updateBestDisplay();
     winMessage.textContent = "";
+    scoreDisplay.textContent = "";
 
     createCards();
 

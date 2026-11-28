@@ -153,7 +153,24 @@ button:hover {
 
     .game-board {
         grid-template-columns: repeat(4, 1fr);
-        gap: 8px;
+        gap: 8px;h1 {
+    font-size: 24px;
+}
+
+.card {
+    height: 70px;
+    font-size: 28px;
+}
+
+.game-info {
+    gap: 10px;
+    font-size: 14px;
+}
+
+.player-section input {
+    width: 80%;
+}
+
     }
 
     .card {
@@ -174,4 +191,39 @@ button:hover {
 
 .game-info span {
     font-size: 15px;
+}
+.player-section {
+    margin: 20px 0;
+}
+
+.player-section label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.player-section input {
+    padding: 10px;
+    border: 2px solid #e8a6c8;
+    border-radius: 10px;
+    outline: none;
+    font-size: 16px;
+    text-align: center;
+}
+
+.player-section input:focus {
+    border-color: #c76b9b;
+}
+
+#scoreDisplay {
+    font-size: 20px;
+    font-weight: bold;
+    color: #c04d85;
+    margin-top: 15px;
+}
+
+#winMessage {
+    font-size: 18px;
+    font-weight: bold;
+    color: #d45b91;
 }
